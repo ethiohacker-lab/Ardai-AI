@@ -1,0 +1,5 @@
+# Core agent runs with Python 3.10+ standard library (sqlite3, urllib, html.parser, math, json).
+# Optional packages below enable faster connection pooling, HTML parsing, and vectorized LinUCB math when installed:
+httpx>=0.27.0
+beautifulsoup4>=4.12.0
+numpy>=1.26.0

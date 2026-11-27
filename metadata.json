@@ -1,0 +1,6 @@
+{
+  "name": "RL Web Agent",
+  "description": "Self-contained Python LinUCB reinforcement learning agent with persistent SQLite memory and multi-source web grounding without external LLM APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
